@@ -42,7 +42,7 @@ const startups = [
     status: "Активный продукт",
     metrics: ["Voice AI", "Telephony"],
     gradient: "from-purple-500 to-pink-500",
-    href: "https://studio.barion.ai/nehabar",
+    href: "/nehabar",
     external: false,
   },
 ];
