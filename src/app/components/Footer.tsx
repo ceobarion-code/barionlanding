@@ -35,7 +35,7 @@ export function Footer() {
                 {links.map((link) => (
                   <li key={link}>
                     <a
-                      href={category === "Услуги" ? "/#cases" : "/nehabar"}
+                      href={category === "Услуги" ? "/#cases" : "https://studio.barion.ai/nehabar"}
                       className="text-gray-600 hover:text-gray-900 transition-colors text-sm"
                     >
                       {link}
@@ -53,13 +53,13 @@ export function Footer() {
             © 2026 Barion. Все права защищены.
           </p>
           <div className="flex items-center gap-6 text-sm text-gray-600">
-            <a href="/nehabar" className="hover:text-gray-900 transition-colors">
+            <a href="https://studio.barion.ai/nehabar" className="hover:text-gray-900 transition-colors">
               Политика конфиденциальности
             </a>
-            <a href="/nehabar" className="hover:text-gray-900 transition-colors">
+            <a href="https://studio.barion.ai/nehabar" className="hover:text-gray-900 transition-colors">
               Условия использования
             </a>
-            <a href="/nehabar" className="hover:text-gray-900 transition-colors">
+            <a href="https://studio.barion.ai/nehabar" className="hover:text-gray-900 transition-colors">
               Cookies
             </a>
           </div>
